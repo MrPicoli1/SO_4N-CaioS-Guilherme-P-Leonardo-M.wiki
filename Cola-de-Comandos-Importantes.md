@@ -1,6 +1,6 @@
-#Cola de Comandos Importantes
+# Cola de Comandos Importantes
 
-##Git:
+## Git:
 
 * git init ->Cria um novo repositorio local
 * git clone <caminho_ssh> ->Cria uma copia do repositorio remoto no repositorio local
@@ -15,7 +15,7 @@
 * git commit -m "mensagem_do_commit" ->Faz o commit das alteracoes
 * git push origin <nome_da_branch> ->Faz o push da branch local para o repositorio origem
 
-###Git - SSH:
+### Git - SSH:
 
 * ssh-keygen -t ed25519 -C "email_do_git"
 * eval "$(ssh-agent -s)"
@@ -23,14 +23,14 @@
 * cat ~/.ssh/id_ed25519.pub
 * ssh -T [git@github.com](mailto:git@github.com)
 
-##GCC, C e Novos Arquivos:
+## GCC, C e Novos Arquivos:
 
 * touch nome_arquivo.extensao_arquivo ->Cria um novo arquivo
 * vi nome_arquivo.extensao_arquivo ->Abre o arquivo no VIM
 * gcc nome_arquivo.extensao_arquvio -o nome_arquivo.out ->Compila o arquivo em um programa
 * ./nome_arquivo.out <posiveis_parametros> ->Executa o programa
 
-###VIM:
+### VIM:
 
 * i ->Inicia o modo INSERT para editar o arquivo
 * Botao ESC ->Sai do modo INSERT
