@@ -3,6 +3,8 @@
 ## Git:
 
 * git init ->Cria um novo repositorio local
+* git config --global user.email "email_do_git"
+* git config --global user.name "nome_do_git"
 * git clone <caminho_ssh> ->Cria uma copia do repositorio remoto no repositorio local
 * git branch ->Lista todas as branchs do repositorio
 * git branch -d <nome_da_branch> ->Apaga a branch
