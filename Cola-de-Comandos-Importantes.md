@@ -2,20 +2,21 @@
 
 ## Git:
 
-* git init ->Cria um novo repositorio local
+* git init ->Cria um novo repositório local
 * git config --global user.email "email_do_git"
 * git config --global user.name "nome_do_git"
-* git clone <caminho_ssh> ->Cria uma copia do repositorio remoto no repositorio local
-* git branch ->Lista todas as branchs do repositorio
+* git clone <caminho_ssh> ->Cria uma copia do repositório remoto no repositório local
+* git remote -v ->Pode ser usado para verificar em qual o repositório remoto está sendo trabalhado
+* git branch ->Lista todas as branchs do repositório
 * git branch -d <nome_da_branch> ->Apaga a branch
 * git checkout <nome_da_branch> ->Troca para a branch digitada
 * git checkout -b <nome_da_branch> ->Cria uma nova branch e troca para ela
-* git pull ->Atualiza a branch local com as alteracoes da branch origem
+* git pull ->Atualiza a branch local com as alterações da branch origem
 * git merge <nome_da_branch> ->Faz um merge de uma branch com a branch ativa
-* git status ->Lista todas as mudancas feitas na branch ativa
-* git add * ->Adiciona as modificoes no stagin
-* git commit -m "mensagem_do_commit" ->Faz o commit das alteracoes
-* git push origin <nome_da_branch> ->Faz o push da branch local para o repositorio origem
+* git status ->Lista todas as mudanças feitas na branch ativa
+* git add * ->Adiciona as modificações no stagin
+* git commit -m "mensagem_do_commit" ->Faz o commit das alterações
+* git push origin <nome_da_branch> ->Faz o push da branch local para o repositório origem
 
 ### Git - SSH:
 
@@ -35,6 +36,6 @@
 ### VIM:
 
 * i ->Inicia o modo INSERT para editar o arquivo
-* Botao ESC ->Sai do modo INSERT
+* Botão ESC ->Sai do modo INSERT
 * :wq ->Escreve/Modifica o arquivo e sai
 * :q ->Sai sem salvar
