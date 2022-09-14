@@ -33,6 +33,12 @@
 * gcc nome_arquivo.extensao_arquvio -o nome_arquivo.out ->Compila o arquivo em um programa
 * ./nome_arquivo.out <posiveis_parametros> ->Executa o programa
 
+## Instalar compilador C++ GCC e Rodar
+
+* sudo apt install g++ -> instala o compilador de c++
+* g++ -o nome_arquivo nome_arquivo.cpp -> Compila o arquivo
+* ./main -> roda o arquivo
+
 ### VIM:
 
 * i ->Inicia o modo INSERT para editar o arquivo
