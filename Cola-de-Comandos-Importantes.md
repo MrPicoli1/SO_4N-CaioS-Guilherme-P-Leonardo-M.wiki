@@ -33,6 +33,10 @@
 * gcc nome_arquivo.extensao_arquvio -o nome_arquivo.out ->Compila o arquivo em um programa
 * ./nome_arquivo.out <posiveis_parametros> ->Executa o programa
 
+## AWS
+
+* ssh -i .ssh/labsuser.pem ubuntu@<ip_da_instância> -> Conecta o terminal à instância em execução
+
 ## Instalar compilador C++ GCC e Rodar
 
 * sudo apt install g++ -> instala o compilador de c++
