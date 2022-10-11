@@ -30,18 +30,19 @@
 
 * touch nome_arquivo.extensao_arquivo ->Cria um novo arquivo
 * vi nome_arquivo.extensao_arquivo ->Abre o arquivo no VIM
-* gcc nome_arquivo.extensao_arquvio -o nome_arquivo.out ->Compila o arquivo em um programa
+* gcc nome_arquivo.extensao_arquvio -o nome_arquivo.bin ->Compila o arquivo em um programa
+* gcc -g -Wall nome_arquivo.extensao_arquvio -o nome_arquivo.bin -Ipthread ->Compila o arquivo em um programa com Pthreads
 * ./nome_arquivo.out <posiveis_parametros> ->Executa o programa
 
 ## AWS
 
-* ssh -i .ssh/labsuser.pem ubuntu@<ip_da_instância> -> Conecta o terminal à instância em execução
+* ssh -i .ssh/labsuser.pem ubuntu@<ip_da_instância> ->Conecta o terminal à instância em execução
 
 ## Instalar compilador C++ GCC e Rodar
 
-* sudo apt install g++ -> instala o compilador de c++
-* g++ -o nome_arquivo nome_arquivo.cpp -> Compila o arquivo
-* ./main -> roda o arquivo
+* sudo apt install g++ ->Instala o compilador de c++
+* g++ -o nome_arquivo nome_arquivo.cpp ->Compila o arquivo
+* ./main ->Roda o arquivo
 
 ### VIM:
 
