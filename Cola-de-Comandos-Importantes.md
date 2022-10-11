@@ -32,7 +32,7 @@
 * vi nome_arquivo.extensao_arquivo ->Abre o arquivo no VIM
 * gcc nome_arquivo.extensao_arquvio -o nome_arquivo.bin ->Compila o arquivo em um programa
 * gcc -g -Wall nome_arquivo.extensao_arquvio -o nome_arquivo.bin -Ipthread ->Compila o arquivo em um programa com Pthreads
-* ./nome_arquivo.out <posiveis_parametros> ->Executa o programa
+* ./nome_arquivo.bin <posiveis_parametros> ->Executa o programa
 
 ## AWS
 
