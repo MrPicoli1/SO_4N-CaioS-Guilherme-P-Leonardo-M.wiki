@@ -17,6 +17,7 @@
 * git add * ->Adiciona as modificações no stagin
 * git commit -m "mensagem_do_commit" ->Faz o commit das alterações
 * git push origin <nome_da_branch> ->Faz o push da branch local para o repositório origem
+* git reset --hard ->Remove todas as alterações e commits locais
 
 ### Git - SSH:
 
