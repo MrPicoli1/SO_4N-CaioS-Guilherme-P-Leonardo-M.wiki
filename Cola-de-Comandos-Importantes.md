@@ -30,6 +30,7 @@
 ## GCC, C e Novos Arquivos:
 
 * touch nome_arquivo.extensao_arquivo ->Cria um novo arquivo
+* mkdir nome_da_pasta ->Cria uma nova pasta
 * vi nome_arquivo.extensao_arquivo ->Abre o arquivo no VIM
 * gcc nome_arquivo.extensao_arquvio -o nome_arquivo.bin ->Compila o arquivo em um programa
 * gcc -g -Wall nome_arquivo.extensao_arquvio -o nome_arquivo.bin -Ipthread ->Compila o arquivo em um programa com Pthreads
